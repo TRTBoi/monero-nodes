@@ -41,6 +41,10 @@ The WooKey Team would not ensure the security and availability, please use with 
 
   > node run by supportxmr.com pool
 
+- `node.wagyu.xyz:18089`
+
+  > SSL-enabled community node hosted in Iceland (FlokiNET). MRL ban list enabled. Also reachable over Tor: 6zf55wrcl3k7i7hn4i7dgvupd5nqaieiehm2m5srlvflxz4zb2i7zgid.onion:18089
+
 ### [AutoNode](https://autonode.xmr.pm/)
 
 - Team Support
